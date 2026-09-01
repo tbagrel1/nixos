@@ -96,6 +96,9 @@
     ".gitconfig-tweag" = pkgs.gitconfig.tweag;
   };
 
+  virtualisation.docker.enable = true;
+  users.extraGroups.docker.members = [ "nixos" ];
+
   environment.systemPackages = with pkgs;
     let
       my-python-packages = python-packages: with python-packages; [
@@ -129,6 +132,7 @@
       coreutils
       ctags
       curl
+      d2
       diffutils
       evince
       fzf
