@@ -138,7 +138,9 @@
       fzf
       gcc
       gdb
+      gawk
       git
+      git-absorb
       git-lfs
       github-changelog-generator
       glibc

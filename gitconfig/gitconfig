@@ -24,5 +24,18 @@
 [core]
 	excludesfile = @gitignore@
 
+[include]
+	path = @aliases@
+
 [pull]
   rebase = true
+
+[push]
+  autoSetupRemote = true
+
+[checkout]
+  defaultRemote = origin
+
+[rebase]
+  autosquash = true
+  updateRefs = true
